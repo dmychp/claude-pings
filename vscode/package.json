@@ -1,0 +1,11 @@
+{
+  "name": "claude-pings",
+  "displayName": "Claude pings",
+  "description": "Lets a Claude Code ping open the exact terminal its session runs in.",
+  "publisher": "local",
+  "version": "1.0.0",
+  "engines": { "vscode": "^1.80.0" },
+  "extensionKind": ["ui"],
+  "activationEvents": ["onStartupFinished"],
+  "main": "./extension.js"
+}

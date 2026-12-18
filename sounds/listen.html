@@ -1,0 +1,37 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Card sounds</title>
+<style>
+  body { font: 15px -apple-system, system-ui, sans-serif; max-width: 560px; margin: 40px auto; padding: 0 20px; color: #222; }
+  h1 { font-size: 20px; } h2 { font-size: 15px; margin: 26px 0 8px; color: #555; }
+  .row { display: flex; align-items: center; gap: 12px; padding: 4px 0; }
+  button { width: 34px; height: 34px; border-radius: 50%; border: 1px solid #ccc; background: #fff; cursor: pointer; font-size: 13px; }
+  button:hover { background: #f2f2f2; }
+  p { color: #666; }
+  @media (prefers-color-scheme: dark) { body { background: #1e1e1e; color: #ddd; } h2, p { color: #aaa; } button { background: #2a2a2a; border-color: #555; color: #ddd; } }
+</style>
+<h1>Sounds of the "done" card</h1>
+<p>Folder: ~/.claude/hooks/sounds/&lt;group&gt;/. The card plays the group's files in turn.
+Delete a file you don't like; drop in your own .wav / .mp3 / .aiff / .m4a.</p>
+<h2>Done — green</h2>
+<div class="row"><button onclick="play('done/casino-jackpot.wav')">▶</button><span>casino-jackpot</span></div>
+<div class="row"><button onclick="play('done/casino-payout.wav')">▶</button><span>casino-payout</span></div>
+<div class="row"><button onclick="play('done/casino-three-reels.wav')">▶</button><span>casino-three-reels</span></div>
+<div class="row"><button onclick="play('done/casino-win.wav')">▶</button><span>casino-win</span></div>
+<h2>Partly done — orange</h2>
+<div class="row"><button onclick="play('partial/casino-reel-stop.wav')">▶</button><span>casino-reel-stop</span></div>
+<div class="row"><button onclick="play('partial/casino-small-win.wav')">▶</button><span>casino-small-win</span></div>
+<h2>Needs you — blue</h2>
+<div class="row"><button onclick="play('input/casino-attendant-bell.wav')">▶</button><span>casino-attendant-bell</span></div>
+<div class="row"><button onclick="play('input/casino-insert-coin.wav')">▶</button><span>casino-insert-coin</span></div>
+<h2>Failed — red</h2>
+<div class="row"><button onclick="play('failed/casino-no-win.wav')">▶</button><span>casino-no-win</span></div>
+<div class="row"><button onclick="play('failed/casino-sad-trombone.wav')">▶</button><span>casino-sad-trombone</span></div>
+<div class="row"><button onclick="play('failed/casino-tilt.wav')">▶</button><span>casino-tilt</span></div>
+<h2>Break — purple (stretch reminder)</h2>
+<div class="row"><button onclick="play('break/casino-bonus-round.wav')">▶</button><span>casino-bonus-round</span></div>
+<div class="row"><button onclick="play('break/casino-free-spins.wav')">▶</button><span>casino-free-spins</span></div>
+<script>
+  let a;
+  function play(src) { if (a) a.pause(); a = new Audio(src); a.play(); }
+</script>
