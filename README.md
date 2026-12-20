@@ -3,6 +3,8 @@
 A card in the top right corner when a Claude Code session stops. It says which session it was,
 what happened, and takes you back to exactly that session when you click it.
 
+https://github.com/user-attachments/assets/2578daf2-4cd4-4d0d-ba91-94f5125daa0b
+
 ![The card in its four states](preview.png)
 
 | Sign | Meaning | Sound |
